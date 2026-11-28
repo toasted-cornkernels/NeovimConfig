@@ -17,7 +17,7 @@
       "src": "https://github.com/olimorris/codecompanion.nvim"
     },
     "codeql.nvim": {
-      "rev": "07d3fafcdc0bc95199f197c6ee277869a87147e2",
+      "rev": "726f6e5fd8c00d2b90369e01ac66968cd29e5d83",
       "src": "https://github.com/jeongsoolee09/codeql.nvim"
     },
     "diffview.nvim": {
